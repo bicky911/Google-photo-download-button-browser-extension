@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Download Button for Google Photos",
-  "version": "1.0.1",
-  "description": "One clean download button for Google Photos, next to Share and Info. Uses the built-in Shift+D shortcut, with a menu fallback. No popups, no settings.",
+  "version": "1.0.4",
+  "description": "One clean download button for Google Photos, next to Share and Info. Google's own Download command first, direct-URL fallback second.",
   "content_scripts": [
     {
       "matches": ["https://photos.google.com/*", "https://google.com/*"],
